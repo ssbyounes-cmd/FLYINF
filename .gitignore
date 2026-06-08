@@ -1,0 +1,12 @@
+# Python artifacts
+__pycache__/
+.mypy_cache/
+*.pyc
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Custom debugging
+log_output.txt
